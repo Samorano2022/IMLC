@@ -1381,7 +1381,7 @@ h3 {
   }
 
   .hero-portrait {
-    height: 320px;
+    height: 100%;
   }
 
   .section-pad {
@@ -1483,7 +1483,7 @@ h3 {
   }
 
   .hero-portrait {
-    height: 260px;
+    height: 360px;
     width: min(100%, 360px);
     justify-self: auto;
     align-self: flex-end;

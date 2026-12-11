@@ -67,7 +67,7 @@ export const SPEAKERS: Speaker[] = [
   {
     name: 'Rev. Mrs. Stella Ajetomobi',
     role: 'Vice President, Men of Issachar Vision Inc.',
-    image: 'assets/ReV. Stella Ajetomobi.jpg',
+    image: 'assets/stella.png',
     tag: 'CO-HOST',
   },
   {
@@ -104,6 +104,12 @@ export const SPEAKERS: Speaker[] = [
     name: 'Evang. Mike Bamiloye',
     role: 'Evangelist, founder and president of the film production company Mount Zion Faith Ministries',
     image: 'assets/mike.jpg',
+    tag: 'Guest Minister',
+  },
+  {
+    name: 'Pastor Lawrence Oyor',
+    role: 'Senior Pastor of Davidic Generation Church',
+    image: 'assets/oyor.png',
     tag: 'Guest Minister',
   },
 ];

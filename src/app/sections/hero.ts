@@ -39,7 +39,7 @@ import { UiService } from '../core/ui.service';
       >
         <img
           loading="lazy"
-          src="assets/daddy-mummy.jpeg"
+          src="assets/dad-mum.png"
           alt="Co-Hosts: Rev. Samson & Rev. Mrs. Stella Ajetomobi"
         />
         <div class="portrait-accent"></div>
